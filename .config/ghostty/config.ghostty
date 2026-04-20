@@ -6,9 +6,9 @@ background-blur-radius = 20
 background-opacity = 0.3
 
 # Pfad zu deiner heruntergeladenen Shader-Datei
-# custom-shader = ~/.config/ghostty/shaders/inside-the-matrix.glsl
-# custom-shader = ~/.config/ghostty/shaders/hidden-matrix.glsl
-custom-shader = ~/.config/ghostty/shaders/visible-matrix.glsl
+# custom-shader = ~/.config/ghostty/custom-shaders/inside-the-matrix.glsl
+# custom-shader = ~/.config/ghostty/custom-shaders/hidden-matrix.glsl
+custom-shader = ~/.config/ghostty/custom-shaders/visible-matrix.glsl
 
 # Sehr wichtig: Aktiviert die Animation, damit der Matrix-Regen nicht stillsteht!
 custom-shader-animation = true
