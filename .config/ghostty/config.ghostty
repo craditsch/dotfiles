@@ -1,6 +1,17 @@
-background-blur = macos-glass-regular
+# Deckkraft (0.8 entspricht 80% Sichtbarkeit / 20% Transparenz)
+background-opacity = 0.4
+
+# Blur-Effekt (macht das Glas-Feeling perfekt)
+background-blur-radius = 20
 background-opacity = 0.3
 
-shell-integration = fish
+# Pfad zu deiner heruntergeladenen Shader-Datei
+# custom-shader = ~/.config/ghostty/shaders/inside-the-matrix.glsl
+# custom-shader = ~/.config/ghostty/shaders/hidden-matrix.glsl
+custom-shader = ~/.config/ghostty/shaders/visible-matrix.glsl
 
-new-tab-command = fastfetch
+# Sehr wichtig: Aktiviert die Animation, damit der Matrix-Regen nicht stillsteht!
+custom-shader-animation = true
+
+font-family = "MesloLGS NF"
+shell-integration = fish
