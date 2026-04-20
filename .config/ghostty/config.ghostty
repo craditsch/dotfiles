@@ -1,0 +1,6 @@
+background-blur = macos-glass-regular
+background-opacity = 0.3
+
+shell-integration = fish
+
+new-tab-command = fastfetch
